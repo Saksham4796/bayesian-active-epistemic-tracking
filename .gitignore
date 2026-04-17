@@ -1,0 +1,7 @@
+.env
+cdveam
+eedi_raw_data
+eedi_neurips_2020.zip
+__pycache__/
+*.pyc
+.DS_Store
