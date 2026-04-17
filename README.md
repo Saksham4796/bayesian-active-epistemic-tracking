@@ -178,6 +178,8 @@ The demo simulates:
 
 This script is a **research prototype / demonstration**, not yet wired directly into the Eedi JSON pipeline.
 
+An example of the terminal output produced by this script is available in [particle_filter_demo_terminal_output.txt](particle_filter_demo_terminal_output.txt).
+
 ### Save demo terminal output to a file
 
 For live terminal output and a saved log at the same time:
